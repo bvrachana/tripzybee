@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import "slick-carousel/slick/slick.css";
+@import "slick-carousel/slick/slick-theme.css";
+
+@layer base {
+  body {
+    @apply bg-trip-light text-trip-dark font-sans;
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-trip-primary text-trip-dark font-bold py-3 px-8 rounded-full transition duration-300 ease-in-out hover:shadow-xl hover:bg-opacity-90 focus:outline-none focus:ring-4 focus:ring-trip-primary/70 full-width tracking-wider;
+  }
+
+  .btn-secondary {
+    @apply border-2 border-trip-secondary text-trip-secondary font-semibold py-3 px-8 rounded-full transition duration-300 ease-in-out hover:bg-trip-secondary hover:text-white focus:outline-none focus:ring-4 focus:ring-trip-secondary/50 full-width tracking-wider;
+  }
+
+  .full-width {
+    @apply w-full md:w-auto;
+  }
+}
